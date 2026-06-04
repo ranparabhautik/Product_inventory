@@ -1,0 +1,632 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\features\\product\\handler\\deleteproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\features\\product\\handler\\deleteproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\features\\product\\command\\deleteproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\features\\product\\command\\deleteproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\features\\product\\validator\\deleteproductvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\features\\product\\validator\\deleteproductvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\features\\product\\validator\\createproductvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\features\\product\\validator\\createproductvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\features\\product\\handler\\updateproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\features\\product\\handler\\updateproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\features\\product\\query\\getproductsbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\features\\product\\query\\getproductsbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\mapping\\productmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\mapping\\productmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\features\\product\\handler\\createproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\features\\product\\handler\\createproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\repository\\implementation\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\repository\\implementation\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\repository\\implementation\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\repository\\implementation\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\repository\\interface\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\repository\\interface\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\repository\\interface\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\repository\\interface\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\features\\product\\command\\createproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\features\\product\\command\\createproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\features\\product\\handler\\getproductbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\features\\product\\handler\\getproductbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\features\\product\\handler\\getproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\features\\product\\handler\\getproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\features\\product\\query\\getproductsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\features\\product\\query\\getproductsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\features\\product\\validator\\updateproductvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\features\\product\\validator\\updateproductvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\features\\product\\command\\updateproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\features\\product\\command\\updateproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\repository\\implementation\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\repository\\implementation\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\models\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\models\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\models\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\models\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\repository\\interface\\ireservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\repository\\interface\\ireservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\states\\reservationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\states\\reservationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\states\\concretestates\\expiredreservationstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\states\\concretestates\\expiredreservationstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\states\\concretestates\\cancelreservationstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\states\\concretestates\\cancelreservationstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\states\\concretestates\\completedreservationstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\states\\concretestates\\completedreservationstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\states\\concretestates\\activereservationstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\states\\concretestates\\activereservationstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\states\\ireservationstates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\states\\ireservationstates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\models\\entities\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\models\\entities\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\models\\configurations\\reservationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\models\\configurations\\reservationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\models\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\models\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\models\\entities\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\models\\entities\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\models\\entities\\baseentitiy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\models\\entities\\baseentitiy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\product_inventory\\product_inventory\\models\\entities\\reservationstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8977FD-6DEA-4081-B64B-6E4B9A42354E}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\models\\entities\\reservationstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DeleteProductHandler.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Handler\\DeleteProductHandler.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Features\\Product\\Handler\\DeleteProductHandler.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Handler\\DeleteProductHandler.cs",
+              "RelativeToolTip": "Product_Inventory\\Features\\Product\\Handler\\DeleteProductHandler.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T13:22:06.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeleteProductValidator.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Validator\\DeleteProductValidator.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Features\\Product\\Validator\\DeleteProductValidator.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Validator\\DeleteProductValidator.cs",
+              "RelativeToolTip": "Product_Inventory\\Features\\Product\\Validator\\DeleteProductValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T13:17:44.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DeleteProductCommand.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Command\\DeleteProductCommand.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Features\\Product\\Command\\DeleteProductCommand.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Command\\DeleteProductCommand.cs",
+              "RelativeToolTip": "Product_Inventory\\Features\\Product\\Command\\DeleteProductCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T13:16:32.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateProductHandler.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Handler\\UpdateProductHandler.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Features\\Product\\Handler\\UpdateProductHandler.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Handler\\UpdateProductHandler.cs",
+              "RelativeToolTip": "Product_Inventory\\Features\\Product\\Handler\\UpdateProductHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBIAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T12:53:03.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateProductHandler.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Handler\\CreateProductHandler.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Features\\Product\\Handler\\CreateProductHandler.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Handler\\CreateProductHandler.cs",
+              "RelativeToolTip": "Product_Inventory\\Features\\Product\\Handler\\CreateProductHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T12:39:52.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Repository\\Implementation\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Repository\\Implementation\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Repository\\Implementation\\ProductRepository.cs",
+              "RelativeToolTip": "Product_Inventory\\Repository\\Implementation\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:13:01.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Repository\\Implementation\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Repository\\Implementation\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Repository\\Implementation\\GenericRepository.cs",
+              "RelativeToolTip": "Product_Inventory\\Repository\\Implementation\\GenericRepository.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwCcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:57:19.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateProductValidator.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Validator\\CreateProductValidator.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Features\\Product\\Validator\\CreateProductValidator.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Validator\\CreateProductValidator.cs",
+              "RelativeToolTip": "Product_Inventory\\Features\\Product\\Validator\\CreateProductValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T12:14:54.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Repository\\Interface\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Repository\\Interface\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Repository\\Interface\\IProductRepository.cs",
+              "RelativeToolTip": "Product_Inventory\\Repository\\Interface\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:09:39.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Repository\\Interface\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Repository\\Interface\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Repository\\Interface\\IGenericRepository.cs",
+              "RelativeToolTip": "Product_Inventory\\Repository\\Interface\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:54:18.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductMapping.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Mapping\\ProductMapping.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Mapping\\ProductMapping.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Mapping\\ProductMapping.cs",
+              "RelativeToolTip": "Product_Inventory\\Mapping\\ProductMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T11:18:54.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GetProductsByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Query\\GetProductsByIdQuery.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Features\\Product\\Query\\GetProductsByIdQuery.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Query\\GetProductsByIdQuery.cs",
+              "RelativeToolTip": "Product_Inventory\\Features\\Product\\Query\\GetProductsByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T11:42:47.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateProductCommand.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Command\\CreateProductCommand.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Features\\Product\\Command\\CreateProductCommand.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Command\\CreateProductCommand.cs",
+              "RelativeToolTip": "Product_Inventory\\Features\\Product\\Command\\CreateProductCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T12:07:15.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GetProductByIdHandler.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Handler\\GetProductByIdHandler.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Features\\Product\\Handler\\GetProductByIdHandler.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Handler\\GetProductByIdHandler.cs",
+              "RelativeToolTip": "Product_Inventory\\Features\\Product\\Handler\\GetProductByIdHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T12:35:16.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GetProductHandler.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Handler\\GetProductHandler.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Features\\Product\\Handler\\GetProductHandler.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Handler\\GetProductHandler.cs",
+              "RelativeToolTip": "Product_Inventory\\Features\\Product\\Handler\\GetProductHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T12:23:34.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpdateProductValidator.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Validator\\UpdateProductValidator.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Features\\Product\\Validator\\UpdateProductValidator.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Validator\\UpdateProductValidator.cs",
+              "RelativeToolTip": "Product_Inventory\\Features\\Product\\Validator\\UpdateProductValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T12:17:05.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdateProductCommand.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Command\\UpdateProductCommand.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Features\\Product\\Command\\UpdateProductCommand.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Command\\UpdateProductCommand.cs",
+              "RelativeToolTip": "Product_Inventory\\Features\\Product\\Command\\UpdateProductCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T12:12:10.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetProductsQuery.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Query\\GetProductsQuery.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Features\\Product\\Query\\GetProductsQuery.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Features\\Product\\Query\\GetProductsQuery.cs",
+              "RelativeToolTip": "Product_Inventory\\Features\\Product\\Query\\GetProductsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T11:27:41.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductDTO.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Models\\DTOs\\ProductDTO.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Models\\DTOs\\ProductDTO.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Models\\DTOs\\ProductDTO.cs",
+              "RelativeToolTip": "Product_Inventory\\Models\\DTOs\\ProductDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T11:16:43.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ReservationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Repository\\Implementation\\ReservationRepository.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Repository\\Implementation\\ReservationRepository.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Repository\\Implementation\\ReservationRepository.cs",
+              "RelativeToolTip": "Product_Inventory\\Repository\\Implementation\\ReservationRepository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvxoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:40:41.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Program.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Program.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Program.cs",
+              "RelativeToolTip": "Product_Inventory\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:50:18.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ReservationContext.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\States\\ReservationContext.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\States\\ReservationContext.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\States\\ReservationContext.cs",
+              "RelativeToolTip": "Product_Inventory\\States\\ReservationContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T08:21:37.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IReservationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Repository\\Interface\\IReservationRepository.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Repository\\Interface\\IReservationRepository.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Repository\\Interface\\IReservationRepository.cs",
+              "RelativeToolTip": "Product_Inventory\\Repository\\Interface\\IReservationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:29:27.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Models\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Models\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Models\\Entities\\Product.cs",
+              "RelativeToolTip": "Product_Inventory\\Models\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:13:25.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ExpiredReservationState.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\States\\ConcreteStates\\ExpiredReservationState.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\States\\ConcreteStates\\ExpiredReservationState.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\States\\ConcreteStates\\ExpiredReservationState.cs",
+              "RelativeToolTip": "Product_Inventory\\States\\ConcreteStates\\ExpiredReservationState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T08:47:06.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CancelReservationState.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\States\\ConcreteStates\\CancelReservationState.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\States\\ConcreteStates\\CancelReservationState.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\States\\ConcreteStates\\CancelReservationState.cs",
+              "RelativeToolTip": "Product_Inventory\\States\\ConcreteStates\\CancelReservationState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T08:46:25.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CompletedReservationState.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\States\\ConcreteStates\\CompletedReservationState.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\States\\ConcreteStates\\CompletedReservationState.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\States\\ConcreteStates\\CompletedReservationState.cs",
+              "RelativeToolTip": "Product_Inventory\\States\\ConcreteStates\\CompletedReservationState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T08:43:41.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ActiveReservationState.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\States\\ConcreteStates\\ActiveReservationState.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\States\\ConcreteStates\\ActiveReservationState.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\States\\ConcreteStates\\ActiveReservationState.cs",
+              "RelativeToolTip": "Product_Inventory\\States\\ConcreteStates\\ActiveReservationState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T08:39:46.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IReservationStates.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\States\\IReservationStates.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\States\\IReservationStates.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\States\\IReservationStates.cs",
+              "RelativeToolTip": "Product_Inventory\\States\\IReservationStates.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T08:17:27.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Models\\Entities\\Reservation.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Models\\Entities\\Reservation.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Models\\Entities\\Reservation.cs",
+              "RelativeToolTip": "Product_Inventory\\Models\\Entities\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:16:00.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ReservationConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Models\\Configurations\\ReservationConfiguration.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Models\\Configurations\\ReservationConfiguration.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Models\\Configurations\\ReservationConfiguration.cs",
+              "RelativeToolTip": "Product_Inventory\\Models\\Configurations\\ReservationConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:42:53.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ProductConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Models\\Configurations\\ProductConfiguration.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Models\\Configurations\\ProductConfiguration.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Models\\Configurations\\ProductConfiguration.cs",
+              "RelativeToolTip": "Product_Inventory\\Models\\Configurations\\ProductConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:37:04.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Product_Inventory\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:27:55.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Orders.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Models\\Entities\\Orders.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Models\\Entities\\Orders.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Models\\Entities\\Orders.cs",
+              "RelativeToolTip": "Product_Inventory\\Models\\Entities\\Orders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:19:55.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ReservationState.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Models\\Entities\\ReservationState.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Models\\Entities\\ReservationState.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Models\\Entities\\ReservationState.cs",
+              "RelativeToolTip": "Product_Inventory\\Models\\Entities\\ReservationState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:12:26.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BaseEntitiy.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Models\\Entities\\BaseEntitiy.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Models\\Entities\\BaseEntitiy.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Product_Inventory\\Product_Inventory\\Models\\Entities\\BaseEntitiy.cs",
+              "RelativeToolTip": "Product_Inventory\\Models\\Entities\\BaseEntitiy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:03:46.152Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
